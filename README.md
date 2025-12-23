@@ -1,2 +1,40 @@
-# foodfleet-food-delivery-app-uiux
-FoodFleet is a modern food delivery app UI/UX design built in Figma, featuring a complete design system, reusable components, and user-friendly flows for browsing, ordering, and tracking food deliveries.
+# FoodFleet – Food Delivery App UI/UX Design
+
+## Project Overview
+FoodFleet is a modern food delivery application UI/UX design that focuses on providing a clean, intuitive, and scalable user experience for food ordering platforms.
+
+## Objective
+To design a user-friendly food delivery interface with a strong design system that simplifies browsing, ordering, and tracking food deliveries.
+
+## Target Users
+- Students
+- Working professionals
+- Urban food delivery users
+
+## Tools Used
+- Figma
+
+## UX Focus
+- Simple navigation
+- Clear CTAs
+- Consistent UI patterns
+- Easy checkout flow
+
+## Key Features
+- Food categories & restaurant listing
+- Cart & checkout
+- Order tracking
+- User profile & account screens
+- Design system & reusable components
+
+## Screens
+All screens are available in the **/screens** folder.
+
+## Figma Link
+(https://www.figma.com/design/T9k4AzKSMYR211Z7DnFkDK/FoodFleet--Food-Delivery-App?node-id=1-76&t=ulIKSxlym9osVImh-1)
+
+## Project Duration
+10 Day
+
+## Designer
+**Anukriti Singh**
